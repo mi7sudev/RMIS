@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_interviews",
+  "info": {
+    "singularName": "applicant-interview",
+    "pluralName": "applicant-interviews",
+    "displayName": "Applicant_Interview",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "interviewMode": {
+      "type": "string"
+    },
+    "date_of_interview": {
+      "type": "datetime"
+    },
+    "place_of_interview": {
+      "type": "string"
+    },
+    "remarks": {
+      "type": "string"
+    },
+    "applicants": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_interviews"
+    },
+    "positions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "applicant_interviews"
+    },
+    "notified": {
+      "type": "boolean"
+    },
+    "zoom_link": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "interviewType": {
+      "type": "string"
+    }
+  }
+}

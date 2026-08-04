@@ -1,0 +1,39 @@
+{
+  "name": "rmis-backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A Strapi application",
+  "scripts": {
+    "build": "strapi build",
+    "deploy": "strapi deploy",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi"
+  },
+  "dependencies": {
+    "@strapi/plugin-cloud": "5.23.4",
+    "@strapi/plugin-users-permissions": "5.23.4",
+    "@strapi/strapi": "5.23.4",
+    "@strapi/utils": "^5.10.3",
+    "axios": "^1.8.2",
+    "better-sqlite3": "^12.8.0",
+    "crypto-js": "^4.2.0",
+    "execa": "^9.6.0",
+    "nanoid": "^5.1.3",
+    "pdf-lib": "^1.17.1",
+    "pdf-parse": "^2.4.5",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.0.0",
+    "short-unique-id": "^5.2.0",
+    "strapi": "^3.6.11",
+    "styled-components": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0 <=22.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "ae2e6c7d-5110-48cc-b20c-b13eea032c34"
+  }
+}

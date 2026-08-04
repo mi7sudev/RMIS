@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "eligibilities",
+  "info": {
+    "singularName": "eligibility",
+    "pluralName": "eligibilities",
+    "displayName": "eligibility",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "eligibilities"
+    },
+    "specific_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::specific-eligibility.specific-eligibility",
+      "mappedBy": "eligibility"
+    },
+    "index": {
+      "type": "integer"
+    },
+    "applicant_eligibilities": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-eligibility.applicant-eligibility",
+      "mappedBy": "eligibility_category"
+    }
+  }
+}

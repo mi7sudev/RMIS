@@ -1,0 +1,65 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_awards",
+  "info": {
+    "singularName": "applicant-award",
+    "pluralName": "applicant-awards",
+    "displayName": "applicant_award",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_awards"
+    },
+    "date_granted": {
+      "type": "date"
+    },
+    "positions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "applicant_awards"
+    },
+    "points": {
+      "type": "integer"
+    },
+    "hr_remarks": {
+      "type": "enumeration",
+      "enum": [
+        "Relevant",
+        "Not Applicable"
+      ]
+    },
+    "recognition_type": {
+      "type": "string"
+    },
+    "award_type": {
+      "type": "string"
+    },
+    "recognition_scope": {
+      "type": "string"
+    },
+    "recognition_category": {
+      "type": "string"
+    },
+    "recognition_subcategory": {
+      "type": "string"
+    },
+    "recognition_details": {
+      "type": "string"
+    },
+    "recognition_provider": {
+      "type": "string"
+    },
+    "number": {
+      "type": "integer"
+    }
+  }
+}

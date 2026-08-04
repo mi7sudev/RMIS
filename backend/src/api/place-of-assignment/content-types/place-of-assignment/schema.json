@@ -1,0 +1,31 @@
+{
+  "kind": "collectionType",
+  "collectionName": "place_of_assignments",
+  "info": {
+    "singularName": "place-of-assignment",
+    "pluralName": "place-of-assignments",
+    "displayName": "place_of_assignment",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "text"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "place_of_assignments"
+    },
+    "postions": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::postion.postion",
+      "mappedBy": "place_of_assignment"
+    }
+  }
+}

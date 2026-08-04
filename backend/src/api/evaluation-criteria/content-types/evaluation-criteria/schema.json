@@ -1,0 +1,72 @@
+{
+  "kind": "collectionType",
+  "collectionName": "evaluation_criterias",
+  "info": {
+    "singularName": "evaluation-criteria",
+    "pluralName": "evaluation-criterias",
+    "displayName": "evaluation_criteria",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "effectivity_date": {
+      "type": "datetime"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "evaluation_criteria"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "Education",
+        "Training",
+        "Work Experience"
+      ]
+    },
+    "educationCriteria": {
+      "type": "json",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Education"
+          ]
+        }
+      }
+    },
+    "trainingCriteria": {
+      "type": "json",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Training"
+          ]
+        }
+      }
+    },
+    "workExpCriteria": {
+      "type": "json",
+      "conditions": {
+        "visible": {
+          "==": [
+            {
+              "var": "type"
+            },
+            "Work Experience"
+          ]
+        }
+      }
+    }
+  }
+}

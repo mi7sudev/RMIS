@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_work_experiences",
+  "info": {
+    "singularName": "applicant-work-experience",
+    "pluralName": "applicant-work-experiences",
+    "displayName": "applicant_work_experience",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant_id": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_work_experiences"
+    },
+    "position_title": {
+      "type": "text"
+    },
+    "is_present_work": {
+      "type": "boolean"
+    },
+    "is_govt_service": {
+      "type": "boolean"
+    },
+    "inclusive_date_from": {
+      "type": "datetime",
+      "required": true
+    },
+    "inclusive_date_to": {
+      "type": "datetime",
+      "required": true
+    },
+    "status_of_employment": {
+      "type": "text"
+    },
+    "monthly_salary": {
+      "type": "decimal"
+    },
+    "employer_name": {
+      "type": "text",
+      "required": true
+    },
+    "employer_address": {
+      "type": "text",
+      "required": false
+    },
+    "supervisor_name": {
+      "type": "string",
+      "required": false
+    },
+    "supervisor_position": {
+      "type": "text"
+    },
+    "office": {
+      "type": "text",
+      "required": false
+    },
+    "reason_for_leaving": {
+      "type": "text"
+    },
+    "accomplishment": {
+      "type": "text"
+    },
+    "actual_duties": {
+      "type": "text"
+    },
+    "hr_remarks": {
+      "type": "text"
+    },
+    "year_decimal": {
+      "type": "decimal"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_trainings",
+  "info": {
+    "singularName": "applicant-training",
+    "pluralName": "applicant-trainings",
+    "displayName": "applicant_training",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant_id": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_trainings"
+    },
+    "title_of_training": {
+      "type": "text"
+    },
+    "is_present_work": {
+      "type": "boolean"
+    },
+    "is_govt_service": {
+      "type": "boolean"
+    },
+    "inclusive_date_from": {
+      "type": "datetime"
+    },
+    "inclusive_date_to": {
+      "type": "datetime"
+    },
+    "number_hours": {
+      "type": "integer"
+    },
+    "type_of_training": {
+      "type": "text"
+    },
+    "specify_training": {
+      "type": "text"
+    },
+    "hr_remarks": {
+      "type": "text"
+    },
+    "hour_decimal": {
+      "type": "decimal"
+    }
+  }
+}

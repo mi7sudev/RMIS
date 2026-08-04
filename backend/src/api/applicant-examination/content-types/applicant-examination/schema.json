@@ -1,0 +1,58 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_examinations",
+  "info": {
+    "singularName": "applicant-examination",
+    "pluralName": "applicant-examinations",
+    "displayName": "Applicant_Examination",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "examMode": {
+      "type": "string"
+    },
+    "date_of_examination": {
+      "type": "datetime"
+    },
+    "place_of_examination": {
+      "type": "string"
+    },
+    "remarks": {
+      "type": "text"
+    },
+    "psychosocial_test": {
+      "type": "string"
+    },
+    "rating": {
+      "type": "decimal"
+    },
+    "applicants": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_examinations"
+    },
+    "positions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "applicant_examinations"
+    },
+    "notified": {
+      "type": "boolean"
+    },
+    "zoom_link": {
+      "type": "string"
+    },
+    "year": {
+      "type": "string"
+    },
+    "exam_type": {
+      "type": "string"
+    }
+  }
+}

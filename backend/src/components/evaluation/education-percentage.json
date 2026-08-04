@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_evaluation_education_percentages",
+  "info": {
+    "displayName": "education percentage"
+  },
+  "options": {},
+  "attributes": {
+    "qualification": {
+      "type": "string"
+    },
+    "percentage": {
+      "type": "decimal"
+    }
+  }
+}

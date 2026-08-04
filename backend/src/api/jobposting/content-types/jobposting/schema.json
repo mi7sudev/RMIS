@@ -1,0 +1,82 @@
+{
+  "kind": "collectionType",
+  "collectionName": "jobpostings",
+  "info": {
+    "singularName": "jobposting",
+    "pluralName": "jobpostings",
+    "displayName": "jobposting",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "postions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "jobpostings"
+    },
+    "position_type": {
+      "type": "text"
+    },
+    "duties_responsibilities": {
+      "type": "text"
+    },
+    "contract_date_from": {
+      "type": "datetime"
+    },
+    "contract_date_to": {
+      "type": "datetime"
+    },
+    "publish_date": {
+      "type": "datetime"
+    },
+    "deadline_date": {
+      "type": "datetime"
+    },
+    "processing_date": {
+      "type": "datetime"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "jobpostings"
+    },
+    "applicants": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant.applicant",
+      "inversedBy": "jobIds"
+    },
+    "brief_description": {
+      "type": "text"
+    },
+    "compensation_package": {
+      "type": "text"
+    },
+    "other_qualifications": {
+      "type": "text"
+    },
+    "other_qualifications_richtext": {
+      "type": "richtext"
+    },
+    "brief_description_richtext": {
+      "type": "richtext"
+    },
+    "compensation_package_richtext": {
+      "type": "richtext"
+    },
+    "number_of_vacancy": {
+      "type": "integer"
+    },
+    "applications": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::application.application",
+      "mappedBy": "job"
+    }
+  }
+}

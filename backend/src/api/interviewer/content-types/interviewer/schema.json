@@ -1,0 +1,33 @@
+{
+  "kind": "collectionType",
+  "collectionName": "interviewers",
+  "info": {
+    "singularName": "interviewer",
+    "pluralName": "interviewers",
+    "displayName": "Interviewer"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "division": {
+      "type": "string"
+    },
+    "section": {
+      "type": "string"
+    },
+    "position": {
+      "type": "string"
+    },
+    "applicant_interview_assessments": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-interview-assessment.applicant-interview-assessment",
+      "mappedBy": "interviewers"
+    }
+  }
+}

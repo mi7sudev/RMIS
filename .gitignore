@@ -1,0 +1,42 @@
+# Dependencies
+node_modules
+
+# Build artifacts
+/dist
+/build
+.quasar
+*.quasar-cache
+
+# Strapi runtime / temp data
+.tmp
+.strapi
+.strapi-updater.json
+.strapi-cloud.json
+
+# Local databases (contain user PII - never commit)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs
+.npm/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea
+.vscode
+*.swp
+*~
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment / secrets - commit .env.example ONLY
+.env
+.env.*
+!.env.example

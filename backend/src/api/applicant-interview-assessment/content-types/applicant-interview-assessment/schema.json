@@ -1,0 +1,123 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_interview_assessments",
+  "info": {
+    "singularName": "applicant-interview-assessment",
+    "pluralName": "applicant-interview-assessments",
+    "displayName": "Applicant_Interview_Assessment",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicants": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_interview_assessments"
+    },
+    "positions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "applicant_interview_assessments"
+    },
+    "education_rating": {
+      "type": "integer"
+    },
+    "education_comments": {
+      "type": "text"
+    },
+    "work_experience_rating": {
+      "type": "integer"
+    },
+    "work_experience_comments": {
+      "type": "text"
+    },
+    "training_rating": {
+      "type": "integer"
+    },
+    "training_comments": {
+      "type": "text"
+    },
+    "eligibility_rating": {
+      "type": "integer"
+    },
+    "eligibility_comments": {
+      "type": "text"
+    },
+    "technical_skills_rating": {
+      "type": "integer"
+    },
+    "technical_skills_comments": {
+      "type": "text"
+    },
+    "organizational_awareness_rating": {
+      "type": "integer"
+    },
+    "organizational_awareness_comments": {
+      "type": "text"
+    },
+    "interpersonal_skills_rating": {
+      "type": "integer"
+    },
+    "interpersonal_skills_comments": {
+      "type": "text"
+    },
+    "adaptability_rating": {
+      "type": "integer"
+    },
+    "adaptability_comments": {
+      "type": "text"
+    },
+    "extra_curricular_rating": {
+      "type": "integer"
+    },
+    "extra_curricular_comments": {
+      "type": "text"
+    },
+    "personal_development_rating": {
+      "type": "integer"
+    },
+    "personal_development_comments": {
+      "type": "text"
+    },
+    "technology_application_rating": {
+      "type": "integer"
+    },
+    "technology_application_comments": {
+      "type": "text"
+    },
+    "overall_assessment_rating": {
+      "type": "enumeration",
+      "enum": [
+        "Outstanding",
+        "Better than required",
+        "Meets requirement",
+        "Unsatisfactory"
+      ]
+    },
+    "comment_and_recommendation": {
+      "type": "text"
+    },
+    "interviewers": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::interviewer.interviewer",
+      "inversedBy": "applicant_interview_assessments"
+    },
+    "type_of_application": {
+      "type": "enumeration",
+      "enum": [
+        "Internal",
+        "Government",
+        "Non-Government"
+      ]
+    },
+    "year": {
+      "type": "string"
+    }
+  }
+}

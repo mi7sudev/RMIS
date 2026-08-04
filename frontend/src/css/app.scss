@@ -1,0 +1,30 @@
+// Import Inter font from Google Fonts
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap');
+
+// Define global color variables
+:root {
+  --primary-color: #262652;
+}
+
+// Set Inter as the global font and primary color for text
+body,
+* {
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  color: var(--primary-color);
+  font-size: 1rem; // 16px is the browser default
+  font-weight: 400; // Regular weight for body text
+}
+
+// Optional: Make links use the primary color
+a {
+  color: var(--primary-color);
+}
+
+// Ensure Quasar banners use the global font and color
+.q-banner {
+  font-family: 'Inter', sans-serif !important;
+  color: var(--primary-color) !important;
+}

@@ -1,0 +1,52 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_eligibilities",
+  "info": {
+    "singularName": "applicant-eligibility",
+    "pluralName": "applicant-eligibilities",
+    "displayName": "applicant_eligibility",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "eligibility_category": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::eligibility.eligibility",
+      "inversedBy": "applicant_eligibilities"
+    },
+    "rating": {
+      "type": "text"
+    },
+    "exam_date": {
+      "type": "datetime"
+    },
+    "exam_place": {
+      "type": "text"
+    },
+    "license_number": {
+      "type": "text"
+    },
+    "hr_remarks": {
+      "type": "text"
+    },
+    "license_validity": {
+      "type": "datetime"
+    },
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_eligibilities"
+    },
+    "specific_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::specific-eligibility.specific-eligibility",
+      "mappedBy": "applicant_eligibility"
+    }
+  }
+}

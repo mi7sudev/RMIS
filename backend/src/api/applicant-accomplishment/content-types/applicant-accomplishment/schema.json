@@ -1,0 +1,81 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_accomplishments",
+  "info": {
+    "singularName": "applicant-accomplishment",
+    "pluralName": "applicant-accomplishments",
+    "displayName": "applicant_accomplishment",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title": {
+      "type": "text",
+      "required": true
+    },
+    "attachment": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "date_granted": {
+      "type": "date"
+    },
+    "positions": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::postion.postion",
+      "inversedBy": "applicant_accomplishments"
+    },
+    "type": {
+      "type": "enumeration",
+      "enum": [
+        "Individual",
+        "Group"
+      ]
+    },
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_accomplishments"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "Publications/Papers - Single Authorship",
+        "Publications/Papers - Multi-Authorship (1st)",
+        "Publications/Papers - Multi-Authorship (2nd)",
+        "Publications/Papers - Multi-Authorship (3rd or beyond)",
+        "Patent/Copyright - Single Authorship",
+        "Patent/Copyright - Multi-Authorship (1st)",
+        "Patent/Copyright - Multi-Authorship (2nd)",
+        "Patent/Copyright - Multi-Authorship (3rd or beyond)",
+        "Speaker/Paper Presentation",
+        "Commercialized Technology - Project Leader (less than 3)",
+        "Commercialized Technology - Project Leader (more than 3)",
+        "Commercialized Technology - Asst. Project Leader/Member (less than 3)",
+        "Commercialized Technology - Member (3 or more)"
+      ]
+    },
+    "points": {
+      "type": "integer"
+    },
+    "hr_remarks": {
+      "type": "enumeration",
+      "enum": [
+        "Relevant",
+        "Not Applicable"
+      ]
+    }
+  }
+}

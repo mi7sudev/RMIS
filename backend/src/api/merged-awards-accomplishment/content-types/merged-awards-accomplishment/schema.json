@@ -1,0 +1,40 @@
+{
+  "kind": "collectionType",
+  "collectionName": "merged_awards_accomplishments",
+  "info": {
+    "singularName": "merged-awards-accomplishment",
+    "pluralName": "merged-awards-accomplishments",
+    "displayName": "merged_awards_accomplishment",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "merged_awards_accomplishments"
+    },
+    "applicant_accomplishments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-accomplishment.applicant-accomplishment"
+    },
+    "applicant_awards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-award.applicant-award"
+    },
+    "position": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::postion.postion"
+    },
+    "year": {
+      "type": "string"
+    }
+  }
+}

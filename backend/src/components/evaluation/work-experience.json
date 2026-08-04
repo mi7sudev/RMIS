@@ -1,0 +1,27 @@
+{
+  "collectionName": "components_evaluation_work_experiences",
+  "info": {
+    "displayName": "work experience",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "source": {
+      "type": "enumeration",
+      "enum": [
+        "Government",
+        "Private",
+        "New Entrant"
+      ]
+    },
+    "qualification_standard": {
+      "type": "integer"
+    },
+    "experienceBrackets": {
+      "displayName": "Work Experience Percentage",
+      "type": "component",
+      "repeatable": true,
+      "component": "evaluation.work-experience-percentage"
+    }
+  }
+}

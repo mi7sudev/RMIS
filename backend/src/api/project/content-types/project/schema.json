@@ -1,0 +1,45 @@
+{
+  "kind": "collectionType",
+  "collectionName": "projects",
+  "info": {
+    "singularName": "project",
+    "pluralName": "projects",
+    "displayName": "project",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "code": {
+      "type": "text"
+    },
+    "name": {
+      "type": "text"
+    },
+    "description": {
+      "type": "string"
+    },
+    "place_of_assignment": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::place-of-assignment.place-of-assignment"
+    },
+    "position_type": {
+      "type": "text"
+    },
+    "contract_date_from": {
+      "type": "datetime"
+    },
+    "contract_date_to": {
+      "type": "datetime"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "projects"
+    }
+  }
+}

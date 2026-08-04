@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_evaluation_educations",
+  "info": {
+    "displayName": "education",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "education_percentage": {
+      "type": "component",
+      "component": "evaluation.education-percentage",
+      "repeatable": true
+    },
+    "attainment_level": {
+      "type": "string"
+    }
+  }
+}

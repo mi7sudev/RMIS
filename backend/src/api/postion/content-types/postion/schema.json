@@ -1,0 +1,221 @@
+{
+  "kind": "collectionType",
+  "collectionName": "postions",
+  "info": {
+    "singularName": "postion",
+    "pluralName": "postions",
+    "displayName": "position",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "position_type": {
+      "type": "text"
+    },
+    "item_number": {
+      "type": "text"
+    },
+    "position_title": {
+      "type": "text"
+    },
+    "position_status": {
+      "type": "text"
+    },
+    "position_salary_grade": {
+      "type": "text"
+    },
+    "special_skill": {
+      "type": "text"
+    },
+    "area_code": {
+      "type": "text"
+    },
+    "area_type": {
+      "type": "text"
+    },
+    "level": {
+      "type": "text"
+    },
+    "classification": {
+      "type": "string"
+    },
+    "education_criteria": {
+      "type": "text"
+    },
+    "training_type": {
+      "type": "text"
+    },
+    "other_training": {
+      "type": "text"
+    },
+    "preferred_qualification": {
+      "type": "text"
+    },
+    "competency_requirements": {
+      "type": "text"
+    },
+    "years_required": {
+      "type": "integer"
+    },
+    "hours_required": {
+      "type": "integer"
+    },
+    "office_id": {
+      "type": "integer"
+    },
+    "department_id": {
+      "type": "integer"
+    },
+    "place_of_assignment_id": {
+      "type": "integer"
+    },
+    "section_id": {
+      "type": "integer"
+    },
+    "tranche_id": {
+      "type": "integer"
+    },
+    "salary_grade_id": {
+      "type": "integer"
+    },
+    "step_id": {
+      "type": "integer"
+    },
+    "salary_amount": {
+      "type": "decimal"
+    },
+    "division_id": {
+      "type": "biginteger"
+    },
+    "incumbent_id": {
+      "type": "biginteger"
+    },
+    "date_vacated": {
+      "type": "datetime"
+    },
+    "users": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "plugin::users-permissions.user",
+      "mappedBy": "postion"
+    },
+    "jobpostings": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::jobposting.jobposting",
+      "mappedBy": "postions"
+    },
+    "salary_grade": {
+      "type": "text"
+    },
+    "education": {
+      "type": "text"
+    },
+    "experience": {
+      "type": "text"
+    },
+    "training": {
+      "type": "string"
+    },
+    "eligibility": {
+      "type": "text"
+    },
+    "place_of_assignment": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::place-of-assignment.place-of-assignment",
+      "inversedBy": "postions"
+    },
+    "updated_bies": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "plugin::users-permissions.user",
+      "mappedBy": "postion_update"
+    },
+    "deleted_by": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "position_delete"
+    },
+    "division": {
+      "type": "string"
+    },
+    "section": {
+      "type": "string"
+    },
+    "applicant_examinations": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-examination.applicant-examination",
+      "mappedBy": "positions"
+    },
+    "applicant_interviews": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-interview.applicant-interview",
+      "mappedBy": "positions"
+    },
+    "applicant_interview_assessments": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-interview-assessment.applicant-interview-assessment",
+      "mappedBy": "positions"
+    },
+    "applicant_awards": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-award.applicant-award",
+      "mappedBy": "positions"
+    },
+    "applicant_accomplishments": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-accomplishment.applicant-accomplishment",
+      "mappedBy": "positions"
+    },
+    "competency_requirements_richtext": {
+      "type": "blocks"
+    },
+    "csc_eligibility_group": {
+      "type": "text"
+    },
+    "eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::eligibility.eligibility"
+    },
+    "specific_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::specific-eligibility.specific-eligibility"
+    },
+    "position_salary_step": {
+      "type": "string"
+    },
+    "position_salary_amount": {
+      "type": "string"
+    },
+    "csc_eligibility": {
+      "type": "string"
+    },
+    "csc_education": {
+      "type": "string"
+    },
+    "csc_work_experience": {
+      "type": "string"
+    },
+    "csc_training_requirements": {
+      "type": "string"
+    },
+    "hrmis_id": {
+      "type": "integer"
+    },
+    "position_level": {
+      "type": "integer"
+    }
+  }
+}

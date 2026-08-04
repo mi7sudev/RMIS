@@ -1,0 +1,22 @@
+{
+  "collectionName": "components_evaluation_training_percentages",
+  "info": {
+    "displayName": "training-percentage",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "minHours": {
+      "type": "integer"
+    },
+    "maxHours": {
+      "type": "integer"
+    },
+    "percentage": {
+      "type": "decimal"
+    },
+    "training": {
+      "type": "string"
+    }
+  }
+}

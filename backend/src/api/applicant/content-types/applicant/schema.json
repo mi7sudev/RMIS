@@ -1,0 +1,436 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicants",
+  "info": {
+    "singularName": "applicant",
+    "pluralName": "applicants",
+    "displayName": "applicant",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "employee_number": {
+      "type": "string"
+    },
+    "first_name": {
+      "type": "string"
+    },
+    "middle_name": {
+      "type": "string"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "extension_name": {
+      "type": "string"
+    },
+    "nickname": {
+      "type": "string"
+    },
+    "mobile_number": {
+      "type": "biginteger"
+    },
+    "contact_number": {
+      "type": "string"
+    },
+    "telephone_number": {
+      "type": "string"
+    },
+    "publication": {
+      "type": "string"
+    },
+    "birth_date": {
+      "type": "date"
+    },
+    "birth_place": {
+      "type": "text"
+    },
+    "gender": {
+      "type": "string"
+    },
+    "civil_status": {
+      "type": "string"
+    },
+    "citizenship": {
+      "type": "string"
+    },
+    "religion": {
+      "type": "string"
+    },
+    "naturalized": {
+      "type": "string"
+    },
+    "height": {
+      "type": "string"
+    },
+    "weight": {
+      "type": "string"
+    },
+    "blood_type": {
+      "type": "string"
+    },
+    "pagibig": {
+      "type": "string"
+    },
+    "gsis": {
+      "type": "string"
+    },
+    "philhealth": {
+      "type": "string"
+    },
+    "tin": {
+      "type": "string"
+    },
+    "sss": {
+      "type": "string"
+    },
+    "govt_issued_id": {
+      "type": "string"
+    },
+    "govt_id_issued_number": {
+      "type": "string"
+    },
+    "govt_id_issued_place": {
+      "type": "string"
+    },
+    "govt_id_date_issued": {
+      "type": "string"
+    },
+    "govt_id_valid_until": {
+      "type": "string"
+    },
+    "house_number": {
+      "type": "string"
+    },
+    "street": {
+      "type": "string"
+    },
+    "subdivision": {
+      "type": "string"
+    },
+    "barangay": {
+      "type": "string"
+    },
+    "city": {
+      "type": "string"
+    },
+    "province": {
+      "type": "string"
+    },
+    "country": {
+      "type": "string"
+    },
+    "permanent_house_number": {
+      "type": "string"
+    },
+    "permanent_street": {
+      "type": "string"
+    },
+    "permanent_subdivision": {
+      "type": "string"
+    },
+    "permanent_barangay": {
+      "type": "text"
+    },
+    "permanent_city": {
+      "type": "string"
+    },
+    "permanent_province": {
+      "type": "string"
+    },
+    "permanent_country": {
+      "type": "string"
+    },
+    "permanent_telephone_number": {
+      "type": "string"
+    },
+    "image_path": {
+      "type": "string"
+    },
+    "application_letter_path": {
+      "type": "string"
+    },
+    "pds_path": {
+      "type": "text"
+    },
+    "employment_certificate_path": {
+      "type": "string"
+    },
+    "tor_path": {
+      "type": "string"
+    },
+    "coe_path": {
+      "type": "string"
+    },
+    "training_certificate_path": {
+      "type": "string"
+    },
+    "info_sheet_path": {
+      "type": "string"
+    },
+    "curriculum_vitae_path": {
+      "type": "string"
+    },
+    "performance_path": {
+      "type": "string"
+    },
+    "wexp_path": {
+      "type": "string"
+    },
+    "pending_cases": {
+      "type": "text"
+    },
+    "specify_referral": {
+      "type": "text"
+    },
+    "remarks": {
+      "type": "text"
+    },
+    "qualified": {
+      "type": "boolean"
+    },
+    "zip_code": {
+      "type": "text"
+    },
+    "permanent_zip_code": {
+      "type": "text"
+    },
+    "employee_id": {
+      "type": "text"
+    },
+    "status_of_eployment": {
+      "type": "text"
+    },
+    "submitted_date": {
+      "type": "datetime"
+    },
+    "institution": {
+      "type": "boolean"
+    },
+    "application_status": {
+      "type": "boolean"
+    },
+    "applicant_educations": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-education.applicant-education",
+      "mappedBy": "applicant_id"
+    },
+    "applicant_work_experiences": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-work-experience.applicant-work-experience",
+      "mappedBy": "applicant_id"
+    },
+    "applicant_trainings": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-training.applicant-training",
+      "mappedBy": "applicant_id"
+    },
+    "user": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "plugin::users-permissions.user",
+      "mappedBy": "applicant_id"
+    },
+    "jobIds": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::jobposting.jobposting",
+      "mappedBy": "applicants"
+    },
+    "place_of_birth": {
+      "type": "text"
+    },
+    "isPWD": {
+      "type": "boolean"
+    },
+    "is_government": {
+      "type": "boolean"
+    },
+    "applicant_examinations": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-examination.applicant-examination",
+      "mappedBy": "applicants"
+    },
+    "applicant_interviews": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-interview.applicant-interview",
+      "mappedBy": "applicants"
+    },
+    "applicant_interview_assessments": {
+      "type": "relation",
+      "relation": "manyToMany",
+      "target": "api::applicant-interview-assessment.applicant-interview-assessment",
+      "mappedBy": "applicants"
+    },
+    "applicant_awards": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-award.applicant-award",
+      "mappedBy": "applicant"
+    },
+    "merged_awards_accomplishments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::merged-awards-accomplishment.merged-awards-accomplishment",
+      "mappedBy": "applicant"
+    },
+    "applicant_accomplishments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-accomplishment.applicant-accomplishment",
+      "mappedBy": "applicant"
+    },
+    "applicant_summary_profile": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::applicant-summary-profile.applicant-summary-profile",
+      "mappedBy": "applicant"
+    },
+    "respondent_to": {
+      "type": "string"
+    },
+    "present_address": {
+      "type": "string"
+    },
+    "ethnicity": {
+      "type": "string"
+    },
+    "character_reference": {
+      "type": "json"
+    },
+    "contact_number_secondary": {
+      "type": "string"
+    },
+    "admin_case": {
+      "type": "boolean"
+    },
+    "admin_case_details": {
+      "type": "string"
+    },
+    "crime_charge": {
+      "type": "boolean"
+    },
+    "crime_date": {
+      "type": "date"
+    },
+    "crime_case_status": {
+      "type": "string"
+    },
+    "email_address": {
+      "type": "string"
+    },
+    "specific_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::specific-eligibility.specific-eligibility",
+      "mappedBy": "applicant"
+    },
+    "applicant_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::applicant-eligibility.applicant-eligibility",
+      "mappedBy": "applicant"
+    },
+    "applicant_attachedment_form": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::applicant-form.applicant-form",
+      "mappedBy": "applicant"
+    },
+    "is_fillouted": {
+      "type": "boolean",
+      "default": false
+    },
+    "applications": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::application.application",
+      "mappedBy": "applicant"
+    },
+    "profile_picture": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "notifications": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::notification.notification",
+      "mappedBy": "applicant"
+    },
+    "eligibility_attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "education_attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "work_experience_attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "training_attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "award_attachment": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "merged_pdf": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "collectionType",
+  "collectionName": "courses",
+  "info": {
+    "singularName": "course",
+    "pluralName": "courses",
+    "displayName": "course",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "string"
+    },
+    "abbri": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "applicant_education": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant-education.applicant-education",
+      "inversedBy": "courses"
+    },
+    "level": {
+      "type": "string"
+    }
+  }
+}

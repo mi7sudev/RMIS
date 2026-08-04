@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "specific_eligibilities",
+  "info": {
+    "singularName": "specific-eligibility",
+    "pluralName": "specific-eligibilities",
+    "displayName": "specific_eligibility",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "name": {
+      "type": "text"
+    },
+    "admin": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.user",
+      "inversedBy": "specific_eligibilities"
+    },
+    "eligibility": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::eligibility.eligibility",
+      "inversedBy": "specific_eligibilities"
+    },
+    "level": {
+      "type": "integer"
+    },
+    "index": {
+      "type": "integer"
+    },
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "specific_eligibilities"
+    },
+    "applicant_eligibility": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant-eligibility.applicant-eligibility",
+      "inversedBy": "specific_eligibilities"
+    }
+  }
+}

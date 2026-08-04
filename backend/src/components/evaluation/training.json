@@ -1,0 +1,26 @@
+{
+  "collectionName": "components_evaluation_trainings",
+  "info": {
+    "displayName": "training",
+    "description": ""
+  },
+  "options": {},
+  "attributes": {
+    "hours_completed": {
+      "type": "integer"
+    },
+    "classification": {
+      "type": "enumeration",
+      "enum": [
+        "Specialized - Short-term",
+        "Specialized - Long-term"
+      ]
+    },
+    "percentages": {
+      "displayName": "training-percentage",
+      "type": "component",
+      "repeatable": true,
+      "component": "evaluation.training-percentage"
+    }
+  }
+}

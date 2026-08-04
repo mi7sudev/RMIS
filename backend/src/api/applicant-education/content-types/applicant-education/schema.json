@@ -1,0 +1,70 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_educations",
+  "info": {
+    "singularName": "applicant-education",
+    "pluralName": "applicant-educations",
+    "displayName": "applicant_education",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant_id": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_educations"
+    },
+    "education_level": {
+      "type": "text"
+    },
+    "degree": {
+      "type": "text"
+    },
+    "course": {
+      "type": "text"
+    },
+    "specify_others": {
+      "type": "text"
+    },
+    "school_name": {
+      "type": "text"
+    },
+    "ongoing": {
+      "type": "boolean"
+    },
+    "is_highest_education": {
+      "type": "boolean"
+    },
+    "year_from": {
+      "type": "date"
+    },
+    "year_to": {
+      "type": "date"
+    },
+    "highest_level": {
+      "type": "text"
+    },
+    "units_earned": {
+      "type": "text"
+    },
+    "year_graduated": {
+      "type": "text"
+    },
+    "awards": {
+      "type": "text"
+    },
+    "hr_remarks": {
+      "type": "text"
+    },
+    "courses": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::course.course",
+      "mappedBy": "applicant_education"
+    }
+  }
+}

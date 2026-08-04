@@ -1,0 +1,24 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applicant_summary_profiles",
+  "info": {
+    "singularName": "applicant-summary-profile",
+    "pluralName": "applicant-summary-profiles",
+    "displayName": "Applicant_Summary_Profile"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "applicant": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applicant_summary_profile"
+    },
+    "year": {
+      "type": "string"
+    }
+  }
+}

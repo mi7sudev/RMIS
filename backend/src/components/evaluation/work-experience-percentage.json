@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_evaluation_work_experience_percentages",
+  "info": {
+    "displayName": "Work Experience Percentage"
+  },
+  "options": {},
+  "attributes": {
+    "years": {
+      "type": "integer"
+    },
+    "percentage": {
+      "type": "decimal"
+    }
+  }
+}

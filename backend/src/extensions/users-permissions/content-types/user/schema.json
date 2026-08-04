@@ -1,0 +1,169 @@
+{
+  "kind": "collectionType",
+  "collectionName": "up_users",
+  "info": {
+    "name": "user",
+    "description": "",
+    "singularName": "user",
+    "pluralName": "users",
+    "displayName": "User"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "username": {
+      "type": "string",
+      "minLength": 3,
+      "unique": true,
+      "configurable": false,
+      "required": true
+    },
+    "email": {
+      "type": "email",
+      "minLength": 6,
+      "configurable": false,
+      "required": true
+    },
+    "provider": {
+      "type": "string",
+      "configurable": false
+    },
+    "password": {
+      "type": "password",
+      "minLength": 6,
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "resetPasswordToken": {
+      "type": "string",
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "confirmationToken": {
+      "type": "string",
+      "configurable": false,
+      "private": true,
+      "searchable": false
+    },
+    "confirmed": {
+      "type": "boolean",
+      "default": false,
+      "configurable": false
+    },
+    "blocked": {
+      "type": "boolean",
+      "default": false,
+      "configurable": false
+    },
+    "role": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "plugin::users-permissions.role",
+      "inversedBy": "users",
+      "configurable": false
+    },
+    "postion": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::postion.postion",
+      "inversedBy": "users"
+    },
+    "avatar": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "isAdmin": {
+      "type": "boolean"
+    },
+    "isApplicant": {
+      "type": "boolean"
+    },
+    "first_name": {
+      "type": "text"
+    },
+    "middle_name": {
+      "type": "text"
+    },
+    "last_name": {
+      "type": "string"
+    },
+    "place_of_assignments": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::place-of-assignment.place-of-assignment",
+      "mappedBy": "user"
+    },
+    "jobpostings": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::jobposting.jobposting",
+      "mappedBy": "user"
+    },
+    "evaluation_criteria": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::evaluation-criteria.evaluation-criteria",
+      "mappedBy": "user"
+    },
+    "projects": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::project.project",
+      "mappedBy": "user"
+    },
+    "applicant_id": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "user"
+    },
+    "eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::eligibility.eligibility",
+      "mappedBy": "user"
+    },
+    "postion_update": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::postion.postion",
+      "inversedBy": "updated_bies"
+    },
+    "position_delete": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::postion.postion",
+      "mappedBy": "deleted_by"
+    },
+    "specific_eligibilities": {
+      "type": "relation",
+      "relation": "oneToMany",
+      "target": "api::specific-eligibility.specific-eligibility",
+      "mappedBy": "admin"
+    },
+    "otp": {
+      "type": "text"
+    },
+    "encrypted_id": {
+      "type": "text"
+    },
+    "no_of_attemps": {
+      "type": "integer"
+    },
+    "information_fillouted": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

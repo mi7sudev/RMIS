@@ -1,0 +1,55 @@
+{
+  "kind": "collectionType",
+  "collectionName": "applications",
+  "info": {
+    "singularName": "application",
+    "pluralName": "applications",
+    "displayName": "Application",
+    "description": ""
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "date_applied": {
+      "type": "datetime"
+    },
+    "application_status": {
+      "type": "string"
+    },
+    "applicant": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::applicant.applicant",
+      "inversedBy": "applications"
+    },
+    "job": {
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::jobposting.jobposting",
+      "inversedBy": "applications"
+    },
+    "snapshot_profile": {
+      "type": "json"
+    },
+    "snapshot_awards": {
+      "type": "json"
+    },
+    "snapshot_experiences": {
+      "type": "json"
+    },
+    "snapshot_trainings": {
+      "type": "json"
+    },
+    "snapshot_eligibilities": {
+      "type": "json"
+    },
+    "snapshot_educations": {
+      "type": "json"
+    },
+    "snapshot_attachment": {
+      "type": "json"
+    }
+  }
+}
